@@ -1,0 +1,150 @@
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_Content.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.cache
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.lref
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.exe
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.deps.json
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.runtimeconfig.json
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.pdb
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.AssemblyReference.cache
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.g.resources
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfoInputs.cache
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfo.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.CoreCompileInputs.cache
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.Up2Date
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\refint\UP01.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.pdb
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.genruntimeconfig.cache
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\ref\UP01.dll
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.g.cs
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.baml
+C:\Users\ELNar\OneDrive\Desktop\up01 all files\up\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.exe
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.deps.json
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.runtimeconfig.json
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\UP01.pdb
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.AssemblyReference.cache
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_Content.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.cache
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.lref
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.g.resources
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfoInputs.cache
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfo.cs
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.CoreCompileInputs.cache
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.Up2Date
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\refint\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.pdb
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\UP01.genruntimeconfig.cache
+C:\Users\Mistrik\OneDrive\Desktop\up01 all files1\up\UP01\UP01\obj\Debug\net8.0-windows\ref\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\UP01.exe
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\UP01.deps.json
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\UP01.runtimeconfig.json
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\UP01.pdb
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.AssemblyReference.cache
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01_Content.g.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.cache
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01_MarkupCompile.lref
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\AddZakazWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\AdminCatalogWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\CatalogWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\KorzinaWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\TovarWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\ZakaziWindow.baml
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.g.resources
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfoInputs.cache
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.AssemblyInfo.cs
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.CoreCompileInputs.cache
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.csproj.Up2Date
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\refint\UP01.dll
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.pdb
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\UP01.genruntimeconfig.cache
+C:\Users\Mistrik\OneDrive\Desktop\C#UP01\UP01\UP01\obj\Debug\net8.0-windows\ref\UP01.dll

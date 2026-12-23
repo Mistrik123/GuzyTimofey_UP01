@@ -1,0 +1,166 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Images\Logo\Чудо Обувь.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Logo\Чудо Обувь.ico" />
+    <None Remove="Images\Logo\Чудо Обувь.png" />
+    <None Remove="Images\Tovari\IMG_KB_164811.png" />
+    <None Remove="Images\Tovari\IMG_KB_164816.png" />
+    <None Remove="Images\Tovari\IMG_KB_185501.png" />
+    <None Remove="Images\Tovari\IMG_KSd_185508.png" />
+    <None Remove="Images\Tovari\IMG_KSd_195207.png" />
+    <None Remove="Images\Tovari\IMG_KSho_185512.png" />
+    <None Remove="Images\Tovari\IMG_KS_195213.png" />
+    <None Remove="Images\Tovari\IMG_KS_195217.png" />
+    <None Remove="Images\Tovari\IMG_KS_195222.png" />
+    <None Remove="Images\Tovari\IMG_MB_174349.png" />
+    <None Remove="Images\Tovari\IMG_MB_191200.png" />
+    <None Remove="Images\Tovari\IMG_MB_191205.png" />
+    <None Remove="Images\Tovari\IMG_MSho_190514.png" />
+    <None Remove="Images\Tovari\IMG_MSho_190518.png" />
+    <None Remove="Images\Tovari\IMG_MSho_191612.png" />
+    <None Remove="Images\Tovari\IMG_MS_185531.png" />
+    <None Remove="Images\Tovari\IMG_MS_185532.png" />
+    <None Remove="Images\Tovari\IMG_MS_185533.png" />
+    <None Remove="Images\Tovari\IMG_WB_170859.png" />
+    <None Remove="Images\Tovari\IMG_WB_170905.png" />
+    <None Remove="Images\Tovari\IMG_WB_170906.png" />
+    <None Remove="Images\Tovari\IMG_WSd_174332.png" />
+    <None Remove="Images\Tovari\IMG_WSd_185156.png" />
+    <None Remove="Images\Tovari\IMG_WSd_185551.png" />
+    <None Remove="Images\Tovari\IMG_WSho_174409.png" />
+    <None Remove="Images\Tovari\IMG_WSho_185202.png" />
+    <None Remove="Images\Tovari\IMG_WSho_185545.png" />
+    <None Remove="Images\Tovari\IMG_WS_174110.png" />
+    <None Remove="Images\Tovari\IMG_WS_185528.png" />
+    <None Remove="Images\Tovari\IMG_WS_185535.png" />
+    <None Remove="Images\Tovari\IMG_WS_185538.png" />
+    <None Remove="Images\Tovari\picture.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\Logo\Чудо Обувь.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Logo\Чудо Обувь.ico">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Logo\Чудо Обувь.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KB_164811.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KB_164816.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KB_185501.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KSd_185508.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KSd_195207.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KSho_185512.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KS_195213.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KS_195217.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_KS_195222.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MB_174349.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MB_191200.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MB_191205.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MSho_190514.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MSho_190518.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MSho_191612.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MS_185531.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MS_185532.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_MS_185533.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WB_170859.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WB_170905.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WB_170906.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSd_174332.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSd_185156.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSd_185551.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSho_174409.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSho_185202.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WSho_185545.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WS_174110.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WS_185528.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WS_185535.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\IMG_WS_185538.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Tovari\picture.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,404 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\zakaziwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\zakaziwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\tovarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\tovarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\zakaziwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\zakaziwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\tovarwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\tovarwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\korzinawindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\korzinawindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\models\\zakaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\models\\zakaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\addzakazwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\addzakazwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\admincatalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\admincatalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\admincatalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\admincatalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\korzinawindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\korzinawindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|c:\\users\\mistrik\\onedrive\\desktop\\c#up01\\up01\\up01\\addzakazwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D324C7-1FF1-4F8F-B32A-AADE3944593E}|UP01\\UP01.csproj|solutionrelative:up01\\addzakazwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 798,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151253559:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:168771251:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1621116743:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZakaziWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\ZakaziWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\ZakaziWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\ZakaziWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\ZakaziWindow.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:00:19.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ZakaziWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\ZakaziWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\ZakaziWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\ZakaziWindow.xaml",
+              "RelativeToolTip": "UP01\\ZakaziWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:03:34.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TovarWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\TovarWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\TovarWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\TovarWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\TovarWindow.xaml.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAiwOgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:13:59.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatalogWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\CatalogWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\CatalogWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\CatalogWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\CatalogWindow.xaml.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAUwPQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:17:12.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\CatalogWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\CatalogWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\CatalogWindow.xaml",
+              "RelativeToolTip": "UP01\\CatalogWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:02:49.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TovarWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\TovarWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\TovarWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\TovarWindow.xaml",
+              "RelativeToolTip": "UP01\\TovarWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:03:11.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KorzinaWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\KorzinaWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\KorzinaWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\KorzinaWindow.xaml",
+              "RelativeToolTip": "UP01\\KorzinaWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:02:58.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\MainWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:08:33.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\MainWindow.xaml",
+              "RelativeToolTip": "UP01\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:03:00.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Zakaz.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\Models\\Zakaz.cs",
+              "RelativeDocumentMoniker": "UP01\\Models\\Zakaz.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\Models\\Zakaz.cs",
+              "RelativeToolTip": "UP01\\Models\\Zakaz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:53:02.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\Models\\DBContext.cs",
+              "RelativeDocumentMoniker": "UP01\\Models\\DBContext.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\Models\\DBContext.cs",
+              "RelativeToolTip": "UP01\\Models\\DBContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T06:07:59.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\App.xaml",
+              "RelativeDocumentMoniker": "UP01\\App.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\App.xaml",
+              "RelativeToolTip": "UP01\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:07:47.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddZakazWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AddZakazWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\AddZakazWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AddZakazWindow.xaml",
+              "RelativeToolTip": "UP01\\AddZakazWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:49:24.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminCatalogWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AdminCatalogWindow.xaml",
+              "RelativeDocumentMoniker": "UP01\\AdminCatalogWindow.xaml",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AdminCatalogWindow.xaml",
+              "RelativeToolTip": "UP01\\AdminCatalogWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:44:11.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminCatalogWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AdminCatalogWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\AdminCatalogWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AdminCatalogWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\AdminCatalogWindow.xaml.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAKEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T06:50:38.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KorzinaWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\KorzinaWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\KorzinaWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\KorzinaWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\KorzinaWindow.xaml.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAmwI8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:38:52.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddZakazWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AddZakazWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UP01\\AddZakazWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mistrik\\OneDrive\\Desktop\\C#UP01\\UP01\\UP01\\AddZakazWindow.xaml.cs",
+              "RelativeToolTip": "UP01\\AddZakazWindow.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:13:07.144Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 548,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
